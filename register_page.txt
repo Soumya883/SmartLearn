@@ -1,0 +1,1 @@
+Screenshot: Register page UI (capture after running frontend).
